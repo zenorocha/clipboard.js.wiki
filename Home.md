@@ -1,1 +1,3 @@
-Welcome to the clipboard.js wiki!
+Have you used clipboard.js in your site? Let us know here!
+
+* [WakaTime](https://wakatime.com)
