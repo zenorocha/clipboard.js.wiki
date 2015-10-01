@@ -1,4 +1,8 @@
-#### Have you used clipboard.js in your site? Let us know here!
+#### Have you used clipboard.js in your site?
 
 * [WakaTime](https://wakatime.com)
 * [Run Project](http://run.azk.io) ([use case](http://run.azk.io/start/?repo=run-project/stringer))
+
+#### Have you built a clipboard.js wrapper?
+
+* [clipboard-rails](https://rubygems.org/gems/clipboard-rails)
