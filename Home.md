@@ -2,6 +2,7 @@
 
 * [WakaTime](https://wakatime.com)
 * [Run Project](http://run.azk.io) ([use case](http://run.azk.io/start/?repo=run-project/stringer))
+* [Karnov Group](https://karnovgroup.com)
 
 #### Have you built a clipboard.js wrapper?
 
