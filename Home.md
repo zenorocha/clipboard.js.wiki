@@ -6,6 +6,7 @@
 * [Dockbit](https://dockbit.com/)
 * [Jipsum](http://jipsum.com/)
 * [Medium Editor](https://yabwe.github.io/medium-editor/)
+* [RadPad](https://www.onradpad.com/)
 
 #### Have you built a clipboard.js wrapper?
 
