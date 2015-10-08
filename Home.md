@@ -5,6 +5,7 @@
 * [Karnov Group](http://karnovgroup.com)
 * [Dockbit](https://dockbit.com/)
 * [Jipsum](http://jipsum.com/)
+* [Medium Editor](https://yabwe.github.io/medium-editor/)
 
 #### Have you built a clipboard.js wrapper?
 
