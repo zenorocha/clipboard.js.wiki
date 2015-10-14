@@ -7,6 +7,7 @@
 * [Jipsum](http://jipsum.com/)
 * [Medium Editor](https://yabwe.github.io/medium-editor/)
 * [RadPad](https://www.onradpad.com/)
+* [City of Philadelphia](http://cityofphiladelphia.github.io/patterns/)
 
 #### Have you built a clipboard.js wrapper?
 
