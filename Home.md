@@ -8,6 +8,7 @@
 * [Medium Editor](https://yabwe.github.io/medium-editor/)
 * [RadPad](https://www.onradpad.com/)
 * [City of Philadelphia](http://cityofphiladelphia.github.io/patterns/)
+* [Hexwalk](http://hexwalk.in/)
 
 #### Have you built a clipboard.js wrapper?
 
