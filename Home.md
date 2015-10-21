@@ -17,3 +17,4 @@
 * [ember-clipboard](https://www.npmjs.com/package/ember-clipboard)
 * [ember-cli-clipboard](https://www.npmjs.com/package/ember-cli-clipboard)
 * [react-clipboard.js](https://www.npmjs.com/package/react-clipboard.js)
+* [ngclipboard](https://github.com/sachinchoolur/ngclipboard)
