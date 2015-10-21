@@ -13,6 +13,7 @@
 #### Have you built a clipboard.js wrapper?
 
 * [clipboard-rails](https://rubygems.org/gems/clipboard-rails)
+* [clipboard-drupal](https://www.drupal.org/project/clipboardjs)
 * [ember-clipboard](https://www.npmjs.com/package/ember-clipboard)
 * [ember-cli-clipboard](https://www.npmjs.com/package/ember-cli-clipboard)
 * [react-clipboard.js](https://www.npmjs.com/package/react-clipboard.js)
