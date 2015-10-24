@@ -12,6 +12,8 @@
 * [Hexwalk](http://hexwalk.in/)
 * [Swiss Colors](http://swisscolors.net/)
 
+And [much more](https://github.com/search?o=desc&q=clipboard.min.js+in%3Apath&ref=searchresults&s=&type=Code&utf8=%E2%9C%93)!
+
 #### Have you built a clipboard.js wrapper?
 
 * [clipboard-rails](https://rubygems.org/gems/clipboard-rails)
