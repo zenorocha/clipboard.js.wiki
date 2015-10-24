@@ -1,5 +1,6 @@
 #### Have you used clipboard.js in your site?
 
+* [Bootstrap 4](https://github.com/twbs/bootstrap/blob/v4-dev/docs/assets/js/vendor/clipboard.min.js)
 * [WakaTime](https://wakatime.com)
 * [Run Project](http://run.azk.io) ([use case](http://run.azk.io/start/?repo=run-project/stringer))
 * [Karnov Group](http://karnovgroup.com)
