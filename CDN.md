@@ -1,4 +1,4 @@
-clipboard.js is hosted in few different [CDN](https://en.wikipedia.org/wiki/Content_delivery_network) providers:
+This library is hosted in few different [CDN](https://en.wikipedia.org/wiki/Content_delivery_network) providers:
 
 ###### [jsDelivr](https://www.jsdelivr.com/projects/clipboard.js)
 
