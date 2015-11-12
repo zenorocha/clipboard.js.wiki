@@ -16,6 +16,7 @@
 * [aptible.com](https://github.com/aptible/dashboard.aptible.com/issues/387)
 * [Drupal](http://cgit.drupalcode.org/clipboardjs/log/js/clipboard.js)
 * [CertSimple](https://certsimple.com/)
+* [Strong Password Generator](https://chrome.google.com/webstore/detail/strong-password-generator/lpalkkjnignibpokfcdhhjamkpmppndn)
 
 And [much more](https://github.com/search?o=desc&q=clipboard.min.js+in%3Apath&ref=searchresults&s=&type=Code&utf8=%E2%9C%93)!
 
