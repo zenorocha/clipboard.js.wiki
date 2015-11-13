@@ -2,4 +2,12 @@ Due to security restrictions imposed by browser vendors, user interaction is req
 
 ---
 
+On IE11 you can't copy a `<table>` element. A simple workaround is wrapping it with a `<div>` then all works well.
+
+> Originally reported at [#93](https://github.com/zenorocha/clipboard.js/issues/93)
+
+---
+
 In Safari on iOS, only `<input>` and `<textarea>` elements are selected.
+
+> Originally reported at [#124](https://github.com/zenorocha/clipboard.js/issues/124)
