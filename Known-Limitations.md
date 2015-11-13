@@ -1,5 +1,7 @@
 Due to security restrictions imposed by browser vendors, user interaction is required in order copy/cut to work. A simulated click event using JavaScript does not work as this would enable clipboard poisoning.
 
+> Originally reported at [#127](https://github.com/zenorocha/clipboard.js/issues/127)
+
 ---
 
 On IE11 you can't copy a `<table>` element. A simple workaround is wrapping it with a `<div>` then all works well.
