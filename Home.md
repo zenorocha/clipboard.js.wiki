@@ -4,6 +4,7 @@
 * [Choose a license (from GitHub)](http://choosealicense.com/)
 * [CDN JS](https://cdnjs.com/)
 * [Gogs](https://try.gogs.io/gogs/gogs)
+* [Flat UI Colors](http://flatuicolors.com/)
 * [WakaTime](https://wakatime.com)
 * [Run Project](http://run.azk.io) ([use case](http://run.azk.io/start/?repo=run-project/stringer))
 * [Karnov Group](http://karnovgroup.com)
