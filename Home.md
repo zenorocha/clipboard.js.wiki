@@ -36,3 +36,4 @@ And [much more](https://github.com/search?o=desc&q=clipboard.min.js+in%3Apath&re
 * [react-clipboard.js](https://www.npmjs.com/package/react-clipboard.js)
 * [react-clip](https://www.npmjs.com/package/react-clip)
 * [ngclipboard](https://github.com/sachinchoolur/ngclipboard)
+* [elm-clipboard](https://github.com/jdudek/elm-clipboard)
