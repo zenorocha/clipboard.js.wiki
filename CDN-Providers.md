@@ -1,4 +1,4 @@
-This library is hosted by few different [CDN](https://en.wikipedia.org/wiki/Content_delivery_network) providers:
+This library is hosted by few different [CDN](https://en.wikipedia.org/wiki/Content_delivery_network) providers. Go ahead and chose your favorite :)
 
 ###### [jsDelivr](https://www.jsdelivr.com/projects/clipboard.js)
 
