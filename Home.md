@@ -2,6 +2,7 @@
 
 * [Bootstrap 4](https://github.com/twbs/bootstrap/blob/v4-dev/docs/assets/js/vendor/clipboard.min.js)
 * [Zurb Foundation](https://github.com/zurb/foundation-sites/pull/7629)
+* [Open Shift](https://github.com/openshift/origin)
 * [Choose a license (from GitHub)](http://choosealicense.com/)
 * [CDN JS](https://cdnjs.com/)
 * [Gogs](https://try.gogs.io/gogs/gogs)
