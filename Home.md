@@ -6,6 +6,7 @@
 * [Choose a license (from GitHub)](http://choosealicense.com/)
 * [CDN JS](https://cdnjs.com/)
 * [Rocket.chat](https://rocket.chat/)
+* [Latern](https://github.com/getlantern/lantern/commit/7d4465fb06659a94d4d4b9b63a6604d6ba81cc87)
 * [Exercism.io](https://github.com/exercism/exercism.io/pull/2664)
 * [Gogs](https://try.gogs.io/gogs/gogs)
 * [Flat UI Colors](http://flatuicolors.com/)
