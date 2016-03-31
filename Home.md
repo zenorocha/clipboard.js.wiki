@@ -2,6 +2,8 @@
 
 * [Bootstrap 4](https://github.com/twbs/bootstrap/blob/v4-dev/docs/assets/js/vendor/clipboard.min.js)
 * [Zurb Foundation](https://github.com/zurb/foundation-sites/pull/7629)
+* [Wordpress.com](https://github.com/Automattic/wp-calypso)
+* [Elastic's Kibana](https://github.com/elastic/kibana)
 * [Open Shift](https://github.com/openshift/origin)
 * [Choose a license (from GitHub)](http://choosealicense.com/)
 * [CDN JS](https://cdnjs.com/)
@@ -30,7 +32,7 @@
 * [CertSimple](https://certsimple.com/)
 * [Strong Password Generator](https://chrome.google.com/webstore/detail/strong-password-generator/lpalkkjnignibpokfcdhhjamkpmppndn)
 
-And [much more](https://github.com/search?o=desc&q=clipboard.min.js+in%3Apath&ref=searchresults&s=&type=Code&utf8=%E2%9C%93)!
+And [much](https://github.com/search?o=desc&q=clipboard.min.js+in%3Apath&ref=searchresults&s=&type=Code&utf8=%E2%9C%93) [much](https://libraries.io/npm/clipboard/dependent_repositories), [much](https://libraries.io/npm/clipboard/dependents), [more](https://libraries.io/bower/clipboard/dependent-repositories)!
 
 #### Have you built a clipboard.js wrapper?
 
