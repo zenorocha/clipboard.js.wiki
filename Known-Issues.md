@@ -1,8 +1,4 @@
-Bootstrap's modals enforce focus for accessibility reasons but that causes problems with LOTS of third-party libraries, including clipboard.js.
-
-https://github.com/select2/select2/issues?q=is%3Aissue+bootstrap+modal+is%3Aclosed
-https://github.com/zeroclipboard/zeroclipboard/issues?q=is%3Aissue+bootstrap+modal+is%3Aclosed
-https://github.com/twbs/bootstrap/issues?q=is%3Aissue+enforceFocus+is%3Aclosed
+Bootstrap's modal enforce focus for accessibility reasons but that causes problems with [LOTS of third-party libraries](https://github.com/twbs/bootstrap/issues?q=is%3Aissue+enforceFocus+is%3Aclosed), including clipboard.js.
 
 You can turn off this functionality by doing...
 
