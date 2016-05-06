@@ -1,3 +1,27 @@
+Bootstrap's modals enforce focus for accessibility reasons but that causes problems with LOTS of third-party libraries, including clipboard.js.
+
+https://github.com/select2/select2/issues?q=is%3Aissue+bootstrap+modal+is%3Aclosed
+https://github.com/zeroclipboard/zeroclipboard/issues?q=is%3Aissue+bootstrap+modal+is%3Aclosed
+https://github.com/twbs/bootstrap/issues?q=is%3Aissue+enforceFocus+is%3Aclosed
+
+You can turn off this functionality by doing...
+
+*Bootstrap 3*
+```js
+$.fn.modal.Constructor.prototype.enforceFocus = function() {};
+```
+
+*Bootstrap 4*
+```js
+$.fn.modal.Constructor.prototype._enforceFocus = function() {};
+```
+
+If you want to know exactly what you're overriding, check Bootstrap's source code at: https://github.com/twbs/bootstrap/blob/10606a73bcbfc6c723d60e2a1069c921afff0d2a/js/modal.js#L139-L149
+
+> Originally reported at [#155](https://github.com/zenorocha/clipboard.js/issues/155)
+
+---
+
 On IE9-11 there's a prompt that asks if the user wants to allow access to his/her clipboard.
 
 <img width="373" alt="screen shot 2015-10-14 at 8 49 20 pm" src="https://cloud.githubusercontent.com/assets/398893/10504423/33c8fa90-72b5-11e5-8ca9-1a1b0a342e9f.png">
