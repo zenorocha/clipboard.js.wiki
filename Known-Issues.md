@@ -24,6 +24,8 @@ jQuery UI's Dialog also enforce focus for accessibility purposes. You can disabl
 $.ui.dialog.prototype._focusTabbable = $.noop;
 ```
 
+If you want to understand what you're overriding, check the [`_focusTabbable` function](https://github.com/jquery/jquery-ui/blob/63448148a217da7e64c04b21a04982f0d64aabaa/ui/widgets/dialog.js#L300-L326).
+
 > Originally reported at [#187](https://github.com/zenorocha/clipboard.js/issues/187)
 
 ---
