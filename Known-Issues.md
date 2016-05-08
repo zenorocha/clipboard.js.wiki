@@ -18,6 +18,16 @@ If you want to know exactly what you're overriding, check Bootstrap's source cod
 
 ---
 
+jQuery UI's Dialog also enforce focus for accessibility purposes. You can disabled that by running:
+
+```js
+$.ui.dialog.prototype._focusTabbable = $.noop;
+```
+
+> Originally reported at [#187](https://github.com/zenorocha/clipboard.js/issues/187)
+
+---
+
 On IE9-11 there's a prompt that asks if the user wants to allow access to his/her clipboard.
 
 <img width="373" alt="screen shot 2015-10-14 at 8 49 20 pm" src="https://cloud.githubusercontent.com/assets/398893/10504423/33c8fa90-72b5-11e5-8ca9-1a1b0a342e9f.png">
