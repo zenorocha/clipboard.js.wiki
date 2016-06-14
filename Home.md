@@ -46,3 +46,4 @@ And [much](https://github.com/search?o=desc&q=clipboard.min.js+in%3Apath&ref=sea
 * [elm-clipboard](https://github.com/jdudek/elm-clipboard)
 * [closure-clipboard](https://clojars.org/cljsjs/clipboard)
 * [typescript-clipboard](https://github.com/DefinitelyTyped/DefinitelyTyped/pull/7642/files)
+* [angular2-clipboard](https://github.com/maxisam/angular2-clipboard)
