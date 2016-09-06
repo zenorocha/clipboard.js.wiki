@@ -49,3 +49,4 @@ And [much](https://github.com/search?o=desc&q=clipboard.min.js+in%3Apath&ref=sea
 * [angular2-clipboard](https://github.com/maxisam/angular2-clipboard)
 * [jw-ngclipboard](https://www.npmjs.com/package/jw-ngclipboard)
 * [react-clipboard-icon](https://www.npmjs.com/package/react-clipboard-icon)
+* [granite-clipboard](https://github.com/LostInBrittany/granite-clipboard)
