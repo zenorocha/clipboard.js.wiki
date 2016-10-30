@@ -44,7 +44,7 @@ And [much](https://github.com/search?o=desc&q=clipboard.min.js+in%3Apath&ref=sea
 * [react-clip](https://www.npmjs.com/package/react-clip)
 * [ngclipboard](https://github.com/sachinchoolur/ngclipboard)
 * [elm-clipboard](https://github.com/jdudek/elm-clipboard)
-* [closure-clipboard](https://clojars.org/cljsjs/clipboard)
+* [clojure-clipboard](https://clojars.org/cljsjs/clipboard)
 * [typescript-clipboard](https://github.com/DefinitelyTyped/DefinitelyTyped/pull/7642/files)
 * [angular2-clipboard](https://github.com/maxisam/angular2-clipboard)
 * [jw-ngclipboard](https://www.npmjs.com/package/jw-ngclipboard)
