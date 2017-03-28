@@ -50,3 +50,4 @@ And [many](https://github.com/search?o=desc&q=clipboard.min.js+in%3Apath&ref=sea
 * [jw-ngclipboard](https://www.npmjs.com/package/jw-ngclipboard)
 * [react-clipboard-icon](https://www.npmjs.com/package/react-clipboard-icon)
 * [granite-clipboard](https://github.com/LostInBrittany/granite-clipboard)
+* [purescript-clipboard](https://github.com/slamdata/purescript-clipboard)
