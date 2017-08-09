@@ -52,3 +52,4 @@ And [many](https://github.com/search?o=desc&q=clipboard.min.js+in%3Apath&ref=sea
 * [granite-clipboard](https://github.com/LostInBrittany/granite-clipboard)
 * [purescript-clipboard](https://github.com/slamdata/purescript-clipboard)
 * [rclipboard](https://github.com/sbihorel/rclipboard)
+* [click2copy](https://github.com/harryjackson1221/click2copy)
