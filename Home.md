@@ -7,6 +7,7 @@
 * [Open Shift](https://github.com/openshift/origin)
 * [Choose a license (from GitHub)](http://choosealicense.com/)
 * [CDN JS](https://cdnjs.com/)
+* [LaTeX Base](https://latexbase.com)
 * [Rocket.chat](https://rocket.chat/)
 * [Latern](https://github.com/getlantern/lantern/commit/7d4465fb06659a94d4d4b9b63a6604d6ba81cc87)
 * [Exercism.io](https://github.com/exercism/exercism.io/pull/2664)
