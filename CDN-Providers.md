@@ -12,7 +12,7 @@ This library is hosted by few different [CDN](https://en.wikipedia.org/wiki/Cont
 <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.0/clipboard.min.js"></script>
 ```
 
-###### [RawGit](https://rawgit.com)
+###### [RawGit](https://rawgit.com) (Deprecated - Will work till October 2019)
 
 ```html
 <script src="https://cdn.rawgit.com/zenorocha/clipboard.js/v2.0.0/dist/clipboard.min.js"></script>
