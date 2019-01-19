@@ -18,6 +18,12 @@ This library is hosted by few different [CDN](https://en.wikipedia.org/wiki/Cont
 <script src="https://cdn.rawgit.com/zenorocha/clipboard.js/v2.0.0/dist/clipboard.min.js"></script>
 ```
 
+###### [GitHack](https://raw.githack.com) (Based on RawGit)
+
+```html
+<script src="https://rawcdn.githack.com/zenorocha/clipboard.js/v2.0.0/dist/clipboard.min.js"></script>
+```
+
 ###### [unpkg](https://unpkg.com/clipboard/)
 
 ```html
