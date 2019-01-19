@@ -27,5 +27,5 @@ This library is hosted by few different [CDN](https://en.wikipedia.org/wiki/Cont
 ###### [unpkg](https://unpkg.com/clipboard/)
 
 ```html
-<script src="https://unpkg.com/clipboard@2.0.0/dist/clipboard.min.js"></script>
+<script src="https://unpkg.com/clipboard@2/dist/clipboard.min.js"></script>
 ```
