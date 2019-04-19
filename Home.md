@@ -34,6 +34,7 @@
 * [Strong Password Generator](https://chrome.google.com/webstore/detail/strong-password-generator/lpalkkjnignibpokfcdhhjamkpmppndn)
 * [ROS Quick Scan](https://richienb.github.io/ros-quick-scan)
 * [ROS URL Shortener](https://github.com/Richienb/ros-url-shortener)
+* [Gitattributes Generator](https://github.com/Richienb/gitattributes-generator)
 
 And [many](https://github.com/search?o=desc&q=clipboard.min.js+in%3Apath&ref=searchresults&s=&type=Code&utf8=%E2%9C%93), [many](https://libraries.io/npm/clipboard/dependent_repositories), [many](https://libraries.io/npm/clipboard/dependents), [many](https://www.wappalyzer.com/technologies/clipboard-js), [more](https://libraries.io/bower/clipboard/dependent-repositories)!
 
