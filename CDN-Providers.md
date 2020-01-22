@@ -29,3 +29,9 @@ This library is hosted by few different [CDN](https://en.wikipedia.org/wiki/Cont
 ```html
 <script src="https://unpkg.com/clipboard@2/dist/clipboard.min.js"></script>
 ```
+
+###### [Statically](https://statically.io)
+
+```html
+<script src="https://cdn.statically.io/gh/zenorocha/clipboard.js/v2.0.4/dist/clipboard.min.js"></script>
+```
