@@ -3,7 +3,7 @@ This library is hosted by few different [CDN](https://en.wikipedia.org/wiki/Cont
 ###### [jsDelivr](https://www.jsdelivr.com/projects/clipboard.js)
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/clipboard@2/dist/clipboard.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.6/dist/clipboard.min.js"></script>
 ```
 
 ###### [cdnjs](https://cdnjs.com/libraries/clipboard.js)
