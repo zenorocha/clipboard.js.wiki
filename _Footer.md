@@ -1,0 +1,1 @@
+https://github.com/zenorocha/clipboard.js/blob/master/dist/clipboard.js
