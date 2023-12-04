@@ -1,1 +1,1 @@
-https://github.com/zenorocha/clipboard.js/blob/master/dist/clipboard.js
+谢谢谢谢谢谢谢谢
