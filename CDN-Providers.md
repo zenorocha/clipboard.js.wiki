@@ -40,8 +40,3 @@ This library is hosted by few different [CDN](https://en.wikipedia.org/wiki/Cont
 ```html
 <script src="https://cdnjs.webstatic.cn/ajax/libs/clipboard.js/2.0.11/clipboard.min.js"></script>
 ```
-
-###### [BootCDN](https://www.bootcdn.cn/)
-```html
-<script src="https://cdn.bootcdn.net/ajax/libs/clipboard.js/2.0.11/clipboard.min.js"></script>
-```
