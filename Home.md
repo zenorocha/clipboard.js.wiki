@@ -1,56 +1,60 @@
- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT6KajqLTWHtTo6IGAvWSrRetJU_fCTeLJGg&s" alt="Our Team / Project">
+#### Have you used clipboard.js in your site?
 
-  <h1> April 2025, we are facing financial problems
+* [Bootstrap 4](https://github.com/twbs/bootstrap/blob/v4-dev/docs/assets/js/vendor/clipboard.min.js)
+* [Zurb Foundation](https://github.com/zurb/foundation-sites/pull/7629)
+* [Wordpress.com](https://github.com/Automattic/wp-calypso)
+* [Elastic's Kibana](https://github.com/elastic/kibana)
+* [Open Shift](https://github.com/openshift/origin)
+* [Choose a license (from GitHub)](http://choosealicense.com/)
+* [CDN JS](https://cdnjs.com/)
+* [LaTeX Base](https://latexbase.com)
+* [Rocket.chat](https://rocket.chat/)
+* [Latern](https://github.com/getlantern/lantern/commit/7d4465fb06659a94d4d4b9b63a6604d6ba81cc87)
+* [Exercism.io](https://github.com/exercism/exercism.io/pull/2664)
+* [Gogs](https://try.gogs.io/gogs/gogs)
+* [Flat UI Colors](http://flatuicolors.com/)
+* [WakaTime](https://wakatime.com)
+* [Optimizely](http://developers.optimizely.com/)
+* [Whoops](http://filp.github.io/whoops/)
+* [Vagrant Boxes](http://www.vagrantbox.es/)
+* [Bolt CMS](https://docs.bolt.cm/introduction)
+* [BaseKit](http://docs.basekit.com/)
+* [Run Project](http://run.azk.io) ([use case](http://run.azk.io/start/?repo=run-project/stringer))
+* [Karnov Group](http://karnovgroup.com)
+* [Dockbit](https://dockbit.com/)
+* [Jipsum](http://jipsum.com/)
+* [Medium Editor](https://yabwe.github.io/medium-editor/)
+* [RadPad](https://www.onradpad.com/)
+* [City of Philadelphia](http://cityofphiladelphia.github.io/patterns/)
+* [Hexwalk](http://hexwalk.in/)
+* [Swiss Colors](http://swisscolors.net/)
+* [aptible.com](https://github.com/aptible/dashboard.aptible.com/issues/387)
+* [Drupal](http://cgit.drupalcode.org/clipboardjs/log/js/clipboard.js)
+* [CertSimple](https://certsimple.com/)
+* [Strong Password Generator](https://chrome.google.com/webstore/detail/strong-password-generator/lpalkkjnignibpokfcdhhjamkpmppndn)
+* [ROS Quick Scan](https://richienb.github.io/ros-quick-scan)
+* [ROS URL Shortener](https://github.com/Richienb/ros-url-shortener)
+* [Gitattributes Generator](https://github.com/Richienb/gitattributes-generator)
 
- We're a small team building open-source for everyone</h1>
+And [many](https://github.com/search?o=desc&q=clipboard.min.js+in%3Apath&ref=searchresults&s=&type=Code&utf8=%E2%9C%93), [many](https://libraries.io/npm/clipboard/dependent_repositories), [many](https://libraries.io/npm/clipboard/dependents), [many](https://www.wappalyzer.com/technologies/clipboard-js), [more](https://libraries.io/bower/clipboard/dependent-repositories)!
 
-  <p>Hey! We're 9 developers and designers building something we believe in — free, open tools made to help real people.</p>
-  <p>We've been working on this project in our spare time, late at night, on weekends. It's grown into something bigger than we ever expected.</p>
-  <p>But now... we're hitting a wall.</p>
+#### Have you built a clipboard.js wrapper?
 
-  <h1>💸 Why we need help</h1>
-
-  <p>Hosting, tools, testing — it all costs. And right now, we're running on passion alone. Some of us are burning out. Some are considering dropping out just to stay afloat.</p>
-  <p>We don't want that. We want to keep building. For you. For everyone.</p>
-
-  <h1> Support us if you can</h1>
-
-  <p>If our project helped you — or if you just believe in open-source — please consider supporting us.</p>
-  
-# ❤️ Support Our Open-Source Project
-
-## Bitcoin (BTC)
-**Address:**  
-`bc1qm0mwdqqnflahn5rvjzhwexdpg7ehqcmv6nz6ve`
-
-## Ethereum (ETH)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
-
-## USDT (TRC20)
-**Address:**  
-`TSbcfj5jbjsjhtGYoStynS6sQHVkYcgxCn`
-
-## USDT (ERC20)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
-
-## BNB Smart Chain (BEP20)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
-
-## Litecoin (LTC)
-**Address:**  
-`LhtaLLebncPRBSQFHLqYL1xvEe6Lo7x891`
-
-## Solana (SOL)
-**Address:**  
-`2xmmxL8DPNu5dUH84iBWTGXFRbWmUc1fp8L4YEx7bLRZ`
-
-
-  
-**Even a small donation helps us stay alive and keep improving. No pressure. Just thanks for being here.**
-
-  
-<p>The Dev Team — We work for you, thank you for your support!
-</p> 
+* [clipboard-rails](https://rubygems.org/gems/clipboard-rails)
+* [clipboard-drupal](https://www.drupal.org/project/clipboardjs)
+* [ember-clipboard](https://www.npmjs.com/package/ember-clipboard)
+* [ember-cli-clipboard](https://www.npmjs.com/package/ember-cli-clipboard)
+* [react-clipboard.js](https://www.npmjs.com/package/react-clipboard.js)
+* [react-clip](https://www.npmjs.com/package/react-clip)
+* [ngclipboard](https://github.com/sachinchoolur/ngclipboard)
+* [elm-clipboard](https://github.com/jdudek/elm-clipboard)
+* [clojure-clipboard](https://clojars.org/cljsjs/clipboard)
+* [typescript-clipboard](https://github.com/DefinitelyTyped/DefinitelyTyped/pull/7642/files)
+* [angular2-clipboard](https://github.com/maxisam/angular2-clipboard)
+* [jw-ngclipboard](https://www.npmjs.com/package/jw-ngclipboard)
+* [react-clipboard-icon](https://www.npmjs.com/package/react-clipboard-icon)
+* [granite-clipboard](https://github.com/LostInBrittany/granite-clipboard)
+* [purescript-clipboard](https://github.com/slamdata/purescript-clipboard)
+* [rclipboard](https://github.com/sbihorel/rclipboard)
+* [click2copy](https://github.com/harryjackson1221/click2copy)
+* [vue-clipboard](https://github.com/Inndy/vue-clipboard2)
